@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-*.db-wal
-*.db-shm
-.DS_Store
-.venv/
-venv/
-data/raw/
-data/synthetic.db
